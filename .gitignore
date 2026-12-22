@@ -1,0 +1,14 @@
+.build/
+LimpiadorMac.app/
+/LimpiadorMac-*.app/
+/LimpiadorMac-*.zip
+/LimpiadorMac-*.zip.sha256
+LimpiadorMac.nueva.app/
+LimpiadorMac.app.vieja/
+# Copia local de la app y las fuentes antes de una actualización.
+/Reversion-LimpiadorMac-*.zip
+.DS_Store
+
+# Informes locales con rutas e inventarios del equipo
+/ANALISIS-*.md
+/BASURA-*.md
